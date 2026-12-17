@@ -33,8 +33,8 @@ const albumExtras = {
     { src: 'assets/nueva-f25.jpg', alt: 'Mural histórico con fotografías y texto en blanco y negro', title: 'Mural histórico' }
   ],
   'estructuras-exhibidor': [
-    { src: 'assets/nueva-f07.jpg', alt: 'Estructura metálica verde en taller', title: 'Estructura metálica' },
-    { src: 'assets/nueva-f16.jpg', alt: 'Estación de trabajo con estructura metálica blanca', title: 'Estación de trabajo' }
+    { src: 'assets/estructura-medida-2.jpg', alt: 'Estructura metálica con tres contenedores de malla en exterior', title: 'Estructura con contenedores de malla' },
+    { src: 'assets/estructura-medida-3.jpg', alt: 'Estación de trabajo metálica blanca con dos paneles suspendidos', title: 'Estación de trabajo' }
   ],
   'anuncios-exterior': [
     { src: 'assets/nueva-f04.jpg', alt: 'Letrero de bienvenida instalado en una fachada', title: 'Letrero de bienvenida' },
