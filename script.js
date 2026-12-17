@@ -66,6 +66,11 @@ const albumExtras = {
   'anuncios-graficos': [
     { src: 'assets/nueva-f30.jpg', alt: 'Gráfica comercial roja instalada sobre una estructura larga', title: 'Gráfica de gran formato' },
     { src: 'assets/nueva-f45.jpg', alt: 'Espacio de exhibición comercial con paneles gráficos', title: 'Espacio de exhibición' }
+  ],
+  'pintura-electrostatica': [
+    { src: 'assets/pintura-electrostatica-2.jpg', alt: 'Tres gabinetes metálicos grises con superficie antiderrapante', title: 'Gabinetes metálicos' },
+    { src: 'assets/pintura-electrostatica-3.jpg', alt: 'Bancas metálicas con acabado marrón en taller', title: 'Bancas metálicas' },
+    { src: 'assets/pintura-electrostatica-4.jpg', alt: 'Estructuras metálicas blancas suspendidas en una cabina de pintura', title: 'Estructuras en cabina' }
   ]
 };
 let activeAlbum = [];
@@ -81,7 +86,7 @@ filters.forEach(filter => filter.addEventListener('click', () => {
   });
   cards.forEach(card => { card.hidden = category !== 'todos' && card.dataset.category !== category; });
   const visibleCount = cards.filter(card => !card.hidden).length;
-  galleryStatus.textContent = `${visibleCount} ${visibleCount === 1 ? 'grupo visible' : 'grupos visibles'}, con tres fotografías por grupo.`;
+  galleryStatus.textContent = `${visibleCount} ${visibleCount === 1 ? 'grupo visible' : 'grupos visibles'}; cada grupo indica su número de fotografías.`;
 }));
 
 function showPhoto(index) {
@@ -195,4 +200,3 @@ if (heroCarousel) {
     }
   }, 7000);
 }
-
