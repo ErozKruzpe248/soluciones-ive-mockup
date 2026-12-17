@@ -40,9 +40,8 @@ const albumExtras = {
     { src: 'assets/nueva-f04.jpg', alt: 'Letrero de bienvenida instalado en una fachada', title: 'Letrero de bienvenida' },
     { src: 'assets/nueva-f38.jpg', alt: 'Letras de marca en relieve sobre un panel', title: 'Letras en relieve' }
   ],
-  'exhibidores-producto': [
-    { src: 'assets/nueva-f27.jpg', alt: 'Exhibidores de prendas deportivas sobre bases negras', title: 'Exhibidores de prendas' },
-    { src: 'assets/nueva-f41.jpg', alt: 'Pieza promocional montada sobre una mesa de exhibición', title: 'Pieza de exhibición' }
+  'acrilico-producto': [
+    { src: 'assets/nueva-f27.jpg', alt: 'Exhibidores de prendas deportivas sobre bases negras', title: 'Exhibidores de prendas' }
   ],
   'estructuras-gabinetes': [
     { src: 'assets/nueva-f24.jpg', alt: 'Conjunto de gabinetes metálicos grises con puertas transparentes', title: 'Gabinetes con puertas' },
